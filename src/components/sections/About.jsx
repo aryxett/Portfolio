@@ -1,29 +1,32 @@
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import {
-  SiFlutter, SiDart, SiPython, SiJavascript,
-  SiHtml5, SiCss, SiGit, SiMysql, SiPostgresql, SiTailwindcss
+  SiReact, SiNextdotjs, SiFlutter, SiPython, SiTypescript,
+  SiJavascript, SiFastapi, SiDocker, SiPostgresql, SiMongodb,
+  SiTailwindcss, SiGit
 } from 'react-icons/si';
 import SectionWrapper from '../SectionWrapper';
 
 const techIcons = [
-  { icon: SiFlutter, name: 'Flutter', color: '#02569B' },
-  { icon: SiDart, name: 'Dart', color: '#0175C2' },
-  { icon: SiPython, name: 'Python', color: '#3776AB' },
-  { icon: SiJavascript, name: 'JavaScript', color: '#F7DF1E' },
-  { icon: SiTailwindcss, name: 'Tailwind', color: '#06B6D4' },
-  { icon: SiHtml5, name: 'HTML5', color: '#E34F26' },
-  { icon: SiCss, name: 'CSS3', color: '#1572B6' },
-  { icon: SiGit, name: 'Git', color: '#F05032' },
-  { icon: SiPostgresql, name: 'PostgreSQL', color: '#4169E1' },
-  { icon: SiMysql, name: 'MySQL', color: '#4479A1' },
+  { icon: SiReact,      name: 'React.js',    color: '#61DAFB' },
+  { icon: SiNextdotjs,  name: 'Next.js',     color: '#ffffff' },
+  { icon: SiFlutter,    name: 'Flutter',     color: '#02569B' },
+  { icon: SiPython,     name: 'Python',      color: '#3776AB' },
+  { icon: SiTypescript, name: 'TypeScript',  color: '#3178C6' },
+  { icon: SiJavascript, name: 'JavaScript',  color: '#F7DF1E' },
+  { icon: SiFastapi,    name: 'FastAPI',     color: '#009688' },
+  { icon: SiDocker,     name: 'Docker',      color: '#2496ED' },
+  { icon: SiPostgresql, name: 'PostgreSQL',  color: '#4169E1' },
+  { icon: SiMongodb,    name: 'MongoDB',     color: '#47A248' },
+  { icon: SiTailwindcss,name: 'Tailwind',    color: '#06B6D4' },
+  { icon: SiGit,        name: 'Git',         color: '#F05032' },
 ];
 
 const highlights = [
-  { label: 'Full-Stack', desc: 'Flutter + FastAPI + PostgreSQL' },
-  { label: 'AI-Driven', desc: 'AI-powered wellness & resume tools' },
-  { label: 'Team Player', desc: 'Google DevFest & hackathons' },
-  { label: 'Fast Learner', desc: 'CGPA 9.00 @ Sandip University' },
+  { label: 'Full-Stack',   desc: 'React / Next.js + FastAPI + PostgreSQL' },
+  { label: 'AI-Driven',    desc: 'OpenAI, Azure OpenAI & Scikit-learn' },
+  { label: 'Cloud & DevOps', desc: 'Docker, GCP, AWS & Kubernetes' },
+  { label: 'Fast Learner', desc: 'CGPA 8.36 @ Sandip University' },
 ];
 
 export default function About() {
@@ -42,10 +45,10 @@ export default function About() {
           <div className="space-y-4 mb-8" style={{ color: 'var(--text-secondary)' }}>
             
             <p className="text-base leading-relaxed">
-             I am a Computer Science undergraduate at <strong style={{ color: 'var(--text-primary)' }}>Sandip University</strong> with a strong focus on AI-driven full-stack development. I enjoy building intelligent products that combine behavioral insights, real-time data, and meaningful user experiences using technologies like React, Node.js, Express, and MongoDB.
+             I am a Computer Science undergraduate at <strong style={{ color: 'var(--text-primary)' }}>Sandip University</strong> with a strong focus on AI-driven full-stack development. I build intelligent products using React, Next.js, FastAPI, and Flutter — combining behavioral insights, real-time data, and meaningful user experiences.
             </p>
             <p className="text-base leading-relaxed">
-              I am passionate about creating scalable web applications with clean RESTful APIs and secure authentication. Alongside development, I actively explore AI integrations and modern design patterns to build products that are both smart and user-friendly.
+              I work across the full stack with TypeScript, Node.js, and Python backends, integrating AI via OpenAI and Azure OpenAI APIs. I'm also experienced with cloud and DevOps tooling — Docker, GCP, AWS — and actively explore modern design patterns to ship products that are both smart and user-friendly.
             </p>
              
           </div>
@@ -98,7 +101,7 @@ export default function About() {
             <div className="mt-8 pt-6" style={{ borderTop: '1px solid var(--border)' }}>
               <p className="text-xs font-mono mb-3" style={{ color: 'var(--text-secondary)' }}>core_skills</p>
               <div className="flex flex-wrap gap-2">
-                {['Fitbit API', 'Health Connect', 'REST APIs', 'FastAPI', 'AI Integration', 'DSA', 'OOP', 'DBMS'].map(tag => (
+                {['REST APIs', 'JWT', 'Firebase', 'SQLAlchemy', 'OpenAI API', 'Azure OpenAI', 'DSA', 'OOP', 'DBMS'].map(tag => (
                   <span key={tag} className="tech-badge">{tag}</span>
                 ))}
               </div>

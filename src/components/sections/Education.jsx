@@ -107,7 +107,7 @@ export default function Education() {
             className="glass-card rounded-2xl p-6 inline-block"
           >
             
-            <p className="text-5xl font-bold gradient-text-green">9.00</p>
+            <p className="text-5xl font-bold gradient-text-green">8.36</p>
             <p className="text-sm mt-2" style={{ color: 'var(--text-secondary)' }}>
               B.Tech CSE · Sandip University
             </p>

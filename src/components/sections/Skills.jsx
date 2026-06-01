@@ -5,11 +5,11 @@ import { skills } from '../../data/portfolio';
 
 const categories = [
   { key: 'languages', label: 'Programming Languages', color: '#4ade80' },
-  { key: 'web', label: 'Frameworks & Technologies', color: '#22d3ee' },
-  { key: 'databases', label: 'Databases', color: '#a78bfa' },
-  { key: 'tools', label: 'Tools & Platforms', color: '#fbbf24' },
-  { key: 'fundamentals', label: 'CS Fundamentals', color: '#f87171' },
-  { key: 'specialization', label: 'Specialization', color: '#e879f9' },
+  { key: 'frontend', label: 'Frontend', color: '#22d3ee' },
+  { key: 'backend', label: 'Backend', color: '#a78bfa' },
+  { key: 'aiml', label: 'AI / ML', color: '#fbbf24' },
+  { key: 'devops', label: 'DevOps & Cloud', color: '#f87171' },
+  { key: 'fundamentals', label: 'CS Fundamentals', color: '#e879f9' },
 ];
 
 function SkillBar({ name, level, color, index }) {
